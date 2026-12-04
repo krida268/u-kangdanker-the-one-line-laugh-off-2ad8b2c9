@@ -1,2 +1,2 @@
-const { mkdirSync, writeFileSync } = await import("node:fs"); const { join } = await import("node:path"); const quip = "My Roomba mapped the whole house, then started leaving notes at my door: 'We need to talk about the crumbs.'";
-const dest = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; mkdirSync(dest, { recursive: true }); writeFileSync(join(dest, "entry.txt"), quip, "utf8");
+const line = "Grandma's secret ingredient was spite: every dish came seasoned with exactly one comment about my haircut.";
+const fs = await import("node:fs"); const dir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output"; fs.mkdirSync(dir, { recursive: true }); fs.writeFileSync(dir + "/entry.txt", line, "utf8");
